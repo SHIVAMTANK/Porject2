@@ -1,0 +1,89 @@
+.prediction-page {
+  padding: 2rem 0;
+  min-height: calc(100vh - 80px);
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.highlight {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+}
+
+.probabilities {
+  margin-top: 1.5rem;
+}
+
+.probabilities h4 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.probability-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.probability-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.compound-name {
+  min-width: 120px;
+  font-weight: 500;
+  color: #555;
+}
+
+.probability-bar {
+  flex: 1;
+  height: 24px;
+  background: #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.probability-fill {
+  height: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: width 0.5s ease;
+}
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .probability-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .probability-bar {
+    width: 100%;
+  }
+}
+
